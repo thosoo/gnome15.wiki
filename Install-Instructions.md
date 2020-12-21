@@ -1,5 +1,7 @@
 # Fedora
 To install gnome15 on fedora, do the following.
+
+## Dependencies
 Some more sophisticated install instructions are found [here](https://github.com/Gnome15/gnome15/wiki/Installing-on-Fedora-26).
 ``` sh
 
@@ -25,7 +27,10 @@ git clone https://github.com/tuomasjjrasanen/python-uinput.git
 cd python-uinput
 sudo python setup.py install
 cd ../..
+```
 
+## General build instructions
+``` sh
 sudo autoreconf -i
 sudo ./configure
 make
