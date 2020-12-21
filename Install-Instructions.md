@@ -1,6 +1,6 @@
 # Fedora
 To install gnome15 on fedora, do the following.
-Some more sophisticated install instructions are found (here)[https://github.com/Gnome15/gnome15/wiki/Installing-on-Fedora-26].
+Some more sophisticated install instructions are found [here](https://github.com/Gnome15/gnome15/wiki/Installing-on-Fedora-26).
 ``` sh
 
 sudo dnf install libXtst-devel libxkbfile-devel
