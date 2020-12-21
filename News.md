@@ -1,3 +1,5 @@
+This page contains the contents of the old NEWS file.
+
 # gnome15 0.10.2 (2015-05-14)
 
 Gnome15 is a suite of tools for the Logitech G series keyboards and
